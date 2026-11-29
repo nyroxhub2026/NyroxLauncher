@@ -8,8 +8,8 @@
     <!-- Languages list part -->
 
     <!-- Login strings -->
-    <string name="login_online_username_hint">Username</string>
-    <string name="login_online_login_label">Login</string>
+    <string name="login_online_username_hint">Օգտանուն</string>
+    <string name="login_online_login_label">ՄՈՒՏՔ</string>
 
     <!-- Hint -->
     <string name="hint_control_mapping">Touch the cogwheel icon to open the context menu ⚙\nTap a button to customize: edit, resize, remove, or change its keybinds.</string>
@@ -34,7 +34,7 @@
     -->
 
     <!-- MCLauncherActivity: Tabs -->
-    <string name="mcl_tab_wiki">Wiki</string>
+    <string name="mcl_tab_wiki">ՎԻԿԻ</string>
 
     <!-- MCLauncherActivity: Account status -->
 
@@ -45,7 +45,7 @@
     <string name="mcl_launch_download_assets">Preparing to download resources</string>
 
     <string name="mcl_options">Options</string>
-    <string name="mcl_option_customcontrol">Custom controls</string>
+    <string name="mcl_option_customcontrol">ԿԱՌԱՎԱՐՄԱՆ ԿՈՃԱԿՆԵՐ</string>
 
 
     <string name="mcl_setting_title_use_surface_view">Use alternate surface rendering</string>
@@ -79,20 +79,20 @@
     <string name="mcl_version_clone">Clone</string>
 
     <!-- Global strings -->
-    <string name="global_edit">Edit</string>
+    <string name="global_edit">Խմբագրել</string>
     <string name="global_error">Error</string>
-    <string name="global_load">Load</string>
-    <string name="global_name">Name</string>
-    <string name="global_remove">Remove</string>
+    <string name="global_load">Բեռնել</string>
+    <string name="global_name">Անուն</string>
+    <string name="global_remove">Հեռացնել</string>
     <string name="global_clone">Clone</string>
     <string name="global_restart">Restart</string>
-    <string name="global_save">Save</string>
+    <string name="global_save">Պահպանել</string>
     <string name="global_unpacking">Unpacking %s</string>
     <string name="global_error_field_empty">This field can\'t be empty</string>
     <string name="global_waiting">Wait</string>
-    <string name="global_select">Select</string>
-    <string name="global_retry">Retry</string>
-    <string name="global_default">Default</string>
+    <string name="global_select">Ընտրել</string>
+    <string name="global_retry">Կրկին փորձել</string>
+    <string name="global_default">Լռելյայն</string>
 
     <!-- MainActivity: strings -->
     <string name="mcn_exit_title">Application/Game exited with code %d, check latestlog.txt for more details.</string>
@@ -165,9 +165,9 @@
     <string name="customctrl_selectdefault">Select default controlmap</string>
     <string name="customctrl_export">Export controlmap</string>
 
-    <string name="main_share_logs">Share log file</string>
-    <string name="main_install_jar_file">Execute a .jar</string>
-    <string name="main_play">Play</string>
+    <string name="main_share_logs">ԿԻՍՎԵԼ ՍԽԱԼՆԵՐԻ ՄԱՏՅԱՆՈՎ</string>
+    <string name="main_install_jar_file">ՏԵՂԱԴՐԵԼ JAR ՖԱՅԼ</string>
+    <string name="main_play">ԽԱՂԱԼ</string>
     <string name="autoram_info_msg">Memory set to %d MB</string>
     <string name="mcl_setting_check_libraries">Check libraries after downloading</string>
     <string name="mcl_setting_check_libraries_subtitle">This option forces the launcher to check the library hash if it\'s available. Prevents broken downloads.</string>
@@ -208,8 +208,8 @@
     <string name="preference_mouse_start_description">The virtual mouse appears at startup when this option is on.</string>
     <string name="preference_video_title">Video and renderer</string>
     <string name="preference_video_description">Resolution, renderer and performance</string>
-    <string name="preference_control_title">Control customization</string>
-    <string name="preference_control_description">Gestures, buttons and scaling</string>
+    <string name="preference_control_title">Կառավարման կարգավորում</string>
+    <string name="preference_control_description">Շարժումներ, կոճակներ և չափեր</string>
     <string name="preference_java_title">Java Tweaks</string>
     <string name="preference_java_description">Java Runtimes, JVM Arguments, RAM amount and sandbox</string>
     <string name="preference_misc_title">Miscellaneous settings</string>
@@ -224,8 +224,8 @@
     <string name="preference_use_angle_description">Allows using ANGLE instead of the system driver. Can fix graphical issues with mods on some GPUs</string>
     <string name="preference_force_english_title">Force language to English</string>
     <string name="preference_force_english_description">Allows you to see original strings, as intended by developers. Requires a restart.</string>
-    <string name="preference_edit_controls_title">Edit custom controls</string>
-    <string name="preference_edit_controls_summary">Tweak the control scheme to fit your needs.</string>
+    <string name="preference_edit_controls_title">Խմբագրել կառավարման կոճակները</string>
+    <string name="preference_edit_controls_summary">Կարգավորիր կոճակները քո նախընտրությամբ։</string>
 
     <string name="preference_category_gyro_controls">Gyroscope controls</string>
     <string name="preference_category_virtual_mouse">Virtual mouse</string>
@@ -442,7 +442,7 @@
     <string name="preference_remap_controller_description">Allows you to modify the keyboard keys bound to each controller button</string>
     <string name="mcl_button_social_media">Discord</string>
     <string name="ltw_render_distance_warning_msg">Your GPU is not capable of rendering above 7 render distance without Sodium or other similar mods. The render distance will be automatically reduced when you click "OK".</string>
-    <string name="mcl_button_open_directory">Open game directory</string>
+    <string name="mcl_button_open_directory">ԲԱՑԵԼ ԽԱՂԻ ԹՂԹԱՊԱՆԱԿԸ</string>
     <string name="social_media_invite" translatable="false">https://discord.gg/VHdwQFsaGX</string>
     <string name="local_login_bad_username_title">Unsuitable username</string>
     <string name="local_login_bad_username_text">The username must be between 3–16 characters long, and must only contain latin letters, numbers 0–9 and underscores.</string>
