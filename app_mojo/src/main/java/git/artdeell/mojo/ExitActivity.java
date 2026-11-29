@@ -3,6 +3,8 @@ package git.artdeell.mojo;
 import static git.artdeell.mojo.Tools.shareLog;
 
 import android.content.Context;
+
+import java.io.File;
 import android.content.Intent;
 import android.os.Bundle;
 
@@ -24,7 +26,7 @@ public class ExitActivity extends androidx.appcompat.app.AppCompatActivity {
             isSignal = extras.getBoolean("isSignal", false);
         }
 
-        CrashAnalyzer.Report report = CrashAnalyzer.analyze(Tools.DIR_GAME_HOME);
+        CrashAnalyzer.Report report = CrashAnalyzer.analyze(new File(Tools.DIR_GAME_HOME));
         String exitReason = isSignal
                 ? "Խաղը փակվել է համակարգային ազդանշանի պատճառով։"
                 : "Խաղը փակվել է exit code " + code + " կոդով։";
