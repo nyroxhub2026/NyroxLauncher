@@ -44,6 +44,26 @@
     </PreferenceCategory>
 
     <PreferenceCategory
+        android:title="@string/preference_category_nyrox_pvp_sound">
+        <SwitchPreferenceCompat
+            android:key="pvpTouchSounds"
+            android:defaultValue="true"
+            android:title="@string/preference_pvp_touch_sounds_title"
+            android:summary="@string/preference_pvp_touch_sounds_summary"
+            android:icon="@drawable/ic_px_volume"/>
+        <git.artdeell.mojo.prefs.CustomSeekBarPreference
+            android:key="pvpSoundVolume"
+            android:title="@string/preference_pvp_sound_volume_title"
+            android:summary="@string/preference_pvp_sound_volume_summary"
+            android:defaultValue="65"
+            app2:showSeekBarValue="true"
+            app2:selectable="false"
+            app2:min="0"
+            android:max="100"
+            app2:seekBarIncrement="5"/>
+    </PreferenceCategory>
+
+    <PreferenceCategory
         android:title="@string/preference_category_buttons">
 
         <git.artdeell.mojo.prefs.CustomSeekBarPreference
