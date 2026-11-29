@@ -1,91 +1,128 @@
-<H1 align="center">MojoLauncher (a.k.a. MJLauncher)</H1>
+# NYROX Launcher
 
-<a href="./README_RU.md">Readme на русском</a>
+<p align="center">
+  <img src="./app_mojo/src/main/assets/mojo.png" width="128" alt="NYROX Launcher">
+</p>
 
-<img src="./app_mojo/src/main/assets/mojo.png" align="left" width="150" height="150" alt="MojoLauncher logo">
+<p align="center">
+  <strong>Play Minecraft: Java Edition on Android with NYROX.</strong><br>
+  <em>Built on MojoLauncher / PojavLauncher technology and customized for the NYROXHub community.</em>
+</p>
 
-[![Android CI](https://github.com/MojoLauncher/MojoLauncher/workflows/Android%20CI/badge.svg)](https://github.com/MojoLauncher/MojoLauncher/actions)
-[![GitHub commit activity](https://img.shields.io/github/commit-activity/m/MojoLauncher/MojoLauncher)](https://github.com/MojoLauncher/MojoLauncher/actions)
-[![Discord](https://img.shields.io/discord/1365346109131722753.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://discord.gg/VHdwQFsaGX)
+<p align="center">
+  <a href="#հայերեն">Հայերեն</a> ·
+  <a href="#english">English</a> ·
+  <a href="#हिंदी-latin">हिंदी (Latin)</a>
+</p>
 
-* MojoLauncher is a launcher, based on [PojavLauncher](https://github.com/PojavLauncherTeam/PojavLauncher), that allows you to play Minecraft: Java Edition on your Android device!
+<p align="center">
+  <a href="https://github.com/nyroxhub2026/NyroxLauncher/actions">GitHub Actions builds</a> ·
+  <a href="https://github.com/nyroxhub2026/NyroxLauncher/releases">Releases</a> ·
+  <a href="https://github.com/nyroxhub2026/NyroxLauncher/issues">Report a problem</a>
+</p>
 
-* It can run almost every version of Minecraft, allowing you to use .jar only installers to install modloaders such as [Forge](https://files.minecraftforge.net/) and [Fabric](http://fabricmc.net/) and mods like [OptiFine](https://optifine.net).
+---
 
-## Navigation
-- [Introduction](#introduction)
-- [Getting MojoLauncher](#getting-mojolauncher)
-- [Building](#building) 
-- [Current roadmap](#current-roadmap) 
-- [License](#license) 
-- [Contributing](#contributing) 
-- [Credits & Third party components and their licenses](#credits--third-party-components-and-their-licenses-if-available)
+## Հայերեն
 
-## Introduction 
-* MojoLauncher is a Minecraft: Java Edition launcher for Android based on [PojavLauncher](https://github.com/PojavLauncherTeam/PojavLauncher)
-* This launcher can launch almost all available Minecraft versions ranging from rd-132211 to 26.x snapshots (including Combat Test versions). 
-* Modding via Forge and Fabric are also supported. 
+### Բարի գալուստ NYROX Launcher
 
-## Getting MojoLauncher
+**NYROX Launcher**-ը Android-ի համար նախատեսված Minecraft: Java Edition launcher է՝ հիմնված MojoLauncher / PojavLauncher նախագծերի վրա և հարմարեցված NYROXHub համայնքի համար։
 
-You can get MojoLauncher via four methods:
+### Հնարավորություններ
+- Minecraft: Java Edition-ի գործարկում Android սարքերում։
+- Տարբեր Minecraft տարբերակների աջակցություն՝ կախված սարքի հնարավորություններից և համապատասխան կարգավորումներից։
+- Forge և Fabric mod loader-ների աջակցություն՝ համապատասխան տարբերակների դեպքում։
+- NYROX-ի անհատականացված դիզայն և launcher-ի փորձառություն։
+- Լեզվի ընտրություն՝ Հայերեն, English և Hindi (Latin)։
+- Խաղի գործարկման խնդիրների վերլուծության և օգտակար հուշումների համակարգ։
 
-1. You can get the prebuilt app from the [releases section](http://github.com/mojolauncher/mojolauncher/releases).
+### Ներբեռնում
+- **Պաշտոնական թողարկումներ․** [GitHub Releases](https://github.com/nyroxhub2026/NyroxLauncher/releases)
+- **Թեստային build-եր․** [GitHub Actions](https://github.com/nyroxhub2026/NyroxLauncher/actions)
 
-2. You can get it from Google Play by clicking on this badge:
-[![Google Play](https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png)](https://play.google.com/store/apps/details?id=git.artdeell.mjlaunch)
+Եթե դեռ հրապարակված Release չկա, կարող ես հետևել GitHub Actions բաժնին՝ հասանելի build-երը տեսնելու համար։
 
-3. You can get early builds from [Github Actions](http://github.com/mojolauncher/mojolauncher/actions).
+### Տեսանյութ
+NYROX Launcher-ի ցուցադրական տեսանյութը շուտով կհրապարակվի։ Հղումը կավելացվի այստեղ։
 
-4. You can [build](#building) from source.
-## Building   
-* Build the launcher (it will automatically download all required components)
-```
-./gradlew :app_mojo:assembleDebug
-```
-If you are building on Windows:
-* Replace `./gradlew` with `.\gradlew.bat`
-* Make sure `mojoexec`, `sdl`, `glfw` are symlinked into `app_mojo/src/main/jni/`
+### Խնդիրների հաղորդում
+Եթե խնդիր ես գտել, բացիր [Issue](https://github.com/nyroxhub2026/NyroxLauncher/issues) և հնարավորության դեպքում կցիր log ֆայլը։
 
-## Current roadmap
-- [x] Instance system in favor of profiles
-- [x] Out-of-the box 1.21.5 support
-- [x] mrpack/CurseForge zip import
-- [x] LTW: enable compute shader/image extensions
-- [ ] LTW: resolve issues with Create
-- [ ] LTW: switch to a color-renderable format for framebuffers
-- [ ] Modpack/mod management tool
-- [ ] MMC-compatible instance import
-- [ ] Vintage Story support
-- [ ] Implement common native library standard
+---
 
-## Known Issues
-- Some physical mice may have very slow mouse speed
-- On Holy GL4ES, large texture atlases may be distorted (resulting in stretched/blocky textures in modpacks)
-- Probably more, that's why we have a bug tracker ;) 
+## English
 
-## License
-- MojoLauncher is licensed under [GNU LGPLv3](https://github.com/MojoLauncher/MojoLauncher/blob/v3_openjdk/LICENSE).
+### Welcome to NYROX Launcher
 
-## Contributing
-Contributions are welcome! We appreciate any type of contribution, not only code. For example, you can help the wiki shape up. You can help the [translation](https://mojolauncher.ru/translate/translator.html) too!
+**NYROX Launcher** is a Minecraft: Java Edition launcher for Android, based on the MojoLauncher / PojavLauncher projects and customized for the NYROXHub community.
 
+### Features
+- Run Minecraft: Java Edition on Android devices.
+- Support for multiple Minecraft versions, depending on device capabilities and configuration.
+- Forge and Fabric mod-loader support where compatible.
+- Custom NYROX branding and launcher experience.
+- Language selection: Armenian, English, and Hindi (Latin).
+- Game launch diagnostics with helpful troubleshooting suggestions.
 
-Any code change to this repository should be submitted as a pull request. The description should explain what the code does and give steps to execute it.
+### Download
+- **Official releases:** [GitHub Releases](https://github.com/nyroxhub2026/NyroxLauncher/releases)
+- **Development builds:** [GitHub Actions](https://github.com/nyroxhub2026/NyroxLauncher/actions)
 
-## Third party components, licenses and sources (when applicable)
-- [PojavLauncher](https://github.com/PojavLauncherTeam/PojavLauncher): [GNU LGPLv3 License](https://github.com/PojavLauncherTeam/PojavLauncher/blob/v3_openjdk/LICENSE)
-- Android Support Libraries: [Apache License 2.0](https://android.googlesource.com/platform/prebuilts/maven_repo/android/+/master/NOTICE.txt).
-- [Holy GL4ES](https://github.com/artdeell/gl4es_extra_extra/): [MIT License](https://github.com/ptitSeb/gl4es/blob/master/LICENSE).
-- [OpenJDK](https://github.com/PojavLauncherTeam/openjdk-multiarch-jdk8u): [GNU GPLv2 License](https://openjdk.java.net/legal/gplv2+ce.html).
-- [GLFW](https://github.com/MojoLauncher/glfw): [zlib license](https://github.com/MojoLauncher/glfw/blob/glfw34/LICENSE.md)
-- [SDL](https://github.com/MojoLauncher/MojoSDL): [zlib license](https://github.com/MojoLauncher/MojoSDL/blob/main/LICENSE.txt)
-- [LWJGL2-GLFW](https://github.com/MojoLauncher/lwjgl2-glfw): 3-Clause BSD license
-- [LWJGL3](https://github.com/LWJGL/lwjgl3): [BSD-3 License](https://github.com/LWJGL/lwjgl3/blob/master/LICENSE.md).
-- [mojoexec](https://github.com/MojoLauncher/mojoexec): [MIT License](https://github.com/MojoLauncher/mojoexec/blob/master/LICENSE)
-- [Mesa 3D Graphics Library](https://gitlab.freedesktop.org/mesa/mesa): [MIT License](https://docs.mesa3d.org/license.html).
-- [pro-grade](https://github.com/pro-grade/pro-grade) (Java sandboxing security manager): [Apache License 2.0](https://github.com/pro-grade/pro-grade/blob/master/LICENSE.txt).
-- [Authlib-Injector](https://github.com/yushijinhun/authlib-injector) (Used for authorisation via ely.by): [AGPL-3.0](https://github.com/yushijinhun/authlib-injector/blob/develop/LICENSE).
-- [alsoft](https://github.com/kcat/openal-soft/) (Audio output library): [GNU Library General Public License](https://github.com/kcat/openal-soft/blob/master/COPYING) and [Modified PFFFT](https://github.com/kcat/openal-soft/blob/master/LICENSE-pffft).
-- [oboe](https://github.com/google/oboe): [Apache License 2.0](https://github.com/google/oboe/blob/main/LICENSE).
-- Thanks to [Mineskin](https://mineskin.eu/) for providing Minecraft avatars.
+If no official release is available yet, check GitHub Actions for available development builds.
+
+### Video
+A NYROX Launcher showcase video is coming soon. The video link will be added here.
+
+### Report an issue
+Found a problem? Open an [Issue](https://github.com/nyroxhub2026/NyroxLauncher/issues) and attach the relevant log file if possible.
+
+---
+
+## हिंदी (Latin)
+
+### NYROX Launcher mein aapka swagat hai
+
+**NYROX Launcher** Android ke liye Minecraft: Java Edition launcher hai. Yeh MojoLauncher / PojavLauncher projects par aadharit hai aur NYROXHub community ke liye customize kiya gaya hai.
+
+### Features
+- Android devices par Minecraft: Java Edition chalayein.
+- Device ki kshamata aur settings ke anusaar kai Minecraft versions ka support.
+- Compatible versions ke liye Forge aur Fabric mod-loader support.
+- NYROX ki custom branding aur launcher experience.
+- Bhasha chunne ka vikalp: Armenian, English aur Hindi (Latin).
+- Game launch problems ke liye diagnostics aur upyogi sujhav.
+
+### Download
+- **Official releases:** [GitHub Releases](https://github.com/nyroxhub2026/NyroxLauncher/releases)
+- **Development builds:** [GitHub Actions](https://github.com/nyroxhub2026/NyroxLauncher/actions)
+
+Agar abhi official Release uplabdh nahi hai, to development builds ke liye GitHub Actions dekhein.
+
+### Video
+NYROX Launcher ka showcase video jald hi aayega. Video link yahan add kiya jayega.
+
+### Problem report karein
+Koi samasya mili? [Issue](https://github.com/nyroxhub2026/NyroxLauncher/issues) kholein aur mumkin ho to sambandhit log file attach karein.
+
+---
+
+## Credits and licenses
+
+NYROX Launcher is based on open-source projects. Please see the upstream projects and their licenses:
+
+- [MojoLauncher](https://github.com/MojoLauncher/MojoLauncher)
+- [PojavLauncher](https://github.com/PojavLauncherTeam/PojavLauncher)
+- [OpenJDK](https://openjdk.org/)
+- [LWJGL](https://www.lwjgl.org/)
+- [SDL](https://www.libsdl.org/)
+- [GLFW](https://www.glfw.org/)
+
+This repository retains the applicable third-party notices and license files. See the [LICENSE](./LICENSE) file and the upstream repositories for full license terms.
+
+---
+
+<p align="center">
+  <strong>NYROXHub · NYROX Launcher</strong><br>
+  Made for the community.
+</p>
