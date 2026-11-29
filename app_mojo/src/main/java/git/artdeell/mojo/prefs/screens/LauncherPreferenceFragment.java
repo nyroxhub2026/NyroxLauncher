@@ -15,6 +15,7 @@ import androidx.preference.PreferenceFragmentCompat;
 import git.artdeell.mojo.LauncherActivity;
 import git.artdeell.mojo.R;
 import git.artdeell.mojo.prefs.LauncherPreferences;
+import git.artdeell.mojo.utils.LocaleUtils;
 
 /**
  * Preference for the main screen, any sub-screen should inherit this class for consistent behavior,
@@ -71,6 +72,11 @@ public class LauncherPreferenceFragment extends PreferenceFragmentCompat impleme
 
     @Override
     public void onSharedPreferenceChanged(SharedPreferences p, String s) {
+        if ("launcher_language".equals(s)) {
+            LocaleUtils.setLocale(requireContext());
+            requireActivity().recreate();
+            return;
+        }
         LauncherPreferences.loadPreferences(getContext());
     }
 
