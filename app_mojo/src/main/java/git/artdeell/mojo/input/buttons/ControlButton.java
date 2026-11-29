@@ -23,6 +23,7 @@ import git.artdeell.mojo.R;
 import git.artdeell.mojo.Tools;
 import git.artdeell.mojo.input.ControlData;
 import git.artdeell.mojo.input.ControlLayout;
+import git.artdeell.mojo.input.PvpTouchFeedback;
 import git.artdeell.mojo.input.handleview.EditControlSideDialog;
 import git.artdeell.mojo.prefs.LauncherPreferences;
 
@@ -139,6 +140,7 @@ public class ControlButton extends TextView implements ControlInterface {
 
     @Override
     public void handlePressed() {
+        PvpTouchFeedback.playButtonPress();
         if(!getProperties().isToggle){
             sendKeyPresses(true);
         }
