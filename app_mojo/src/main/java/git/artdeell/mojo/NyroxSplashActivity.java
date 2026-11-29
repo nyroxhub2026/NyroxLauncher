@@ -1,6 +1,9 @@
 package git.artdeell.mojo;
 
 import android.app.Activity;
+import android.media.AudioFormat;
+import android.media.AudioManager;
+import android.media.AudioTrack;
 import android.animation.Animator;
 import android.animation.AnimatorListenerAdapter;
 import android.animation.ObjectAnimator;
@@ -30,6 +33,7 @@ public class NyroxSplashActivity extends Activity {
     private TextView subtitle;
     private ProgressBar spinner;
     private int slide = 0;
+    private AudioTrack funkTrack;
     private final String[] messages = {
         "ԲԱՐԻ ԳԱԼՈՒՍՏ\nNYROX LAUNCHER",
         "Հեղինակ\nItsNyrox",
@@ -41,6 +45,7 @@ public class NyroxSplashActivity extends Activity {
         super.onCreate(state);
         getWindow().setStatusBarColor(Color.rgb(5, 12, 27));
         getWindow().setNavigationBarColor(Color.rgb(5, 12, 27));
+        startOriginalFunkLoop();
         root = new FrameLayout(this);
         root.setBackgroundColor(Color.rgb(5, 12, 27));
         root.addView(new WinterSnowView(this), new FrameLayout.LayoutParams(-1, -1));
@@ -79,6 +84,67 @@ public class NyroxSplashActivity extends Activity {
     }
 
     private int dp(float v) { return (int)(v * getResources().getDisplayMetrics().density + 0.5f); }
+
+
+    /** Original synthesized funk groove; generated locally, no commercial recording. */
+    private void startOriginalFunkLoop() {
+        try {
+            final int rate = 22050;
+            final double bpm = 108.0;
+            final double beat = 60.0 / bpm;
+            final int samples = (int)(rate * beat * 8.0);
+            short[] pcm = new short[samples];
+            double[] bass = {55.0, 55.0, 73.42, 82.41, 55.0, 65.41, 73.42, 49.0};
+            for (int i = 0; i < samples; i++) {
+                double t = i / (double) rate;
+                double beatPos = t / beat;
+                int step = (int) Math.floor(beatPos * 2.0) % 16;
+                double within = (beatPos * 2.0) % 1.0;
+                double v = 0.0;
+                // Tight kick on the main pulse.
+                double kickPhase = (t % beat) * 48.0;
+                double kickEnv = Math.exp(-((t % beat) * 18.0));
+                v += Math.sin(kickPhase) * kickEnv * 0.42;
+                // Snare on beats two and four.
+                double beatFrac = beatPos % 1.0;
+                if (Math.abs(beatFrac - 0.5) < 0.055) {
+                    double n = Math.sin(i * 12.9898) * 0.5 + Math.sin(i * 78.233) * 0.5;
+                    v += n * Math.exp(-Math.abs(beatFrac - 0.5) * 42.0) * 0.16;
+                }
+                // Closed hi-hat on offbeats.
+                if (within < 0.035) v += (Math.sin(i * 91.7) * 0.5) * (1.0 - within / 0.035) * 0.07;
+                // Syncopated rounded bass line.
+                if (step % 2 == 0) {
+                    double env = Math.exp(-within * 5.0);
+                    v += Math.sin(2.0 * Math.PI * bass[(step / 2) % bass.length] * t) * env * 0.23;
+                }
+                // Short bright chord stabs on selected offbeats.
+                if (step == 3 || step == 7 || step == 11 || step == 15) {
+                    double env = Math.exp(-within * 13.0);
+                    double chord = Math.sin(2*Math.PI*220*t) + Math.sin(2*Math.PI*261.63*t) + Math.sin(2*Math.PI*329.63*t);
+                    v += chord * env * 0.045;
+                }
+                pcm[i] = (short)(Math.max(-0.95, Math.min(0.95, v)) * 32767);
+            }
+            funkTrack = new AudioTrack(AudioManager.STREAM_MUSIC, rate,
+                    AudioFormat.CHANNEL_OUT_MONO, AudioFormat.ENCODING_PCM_16BIT,
+                    pcm.length * 2, AudioTrack.MODE_STATIC);
+            funkTrack.write(pcm, 0, pcm.length);
+            funkTrack.setLoopPoints(0, pcm.length, -1);
+            funkTrack.setVolume(0.55f);
+            funkTrack.play();
+        } catch (Exception ignored) {
+            stopOriginalFunkLoop();
+        }
+    }
+
+    private void stopOriginalFunkLoop() {
+        if (funkTrack != null) {
+            try { funkTrack.stop(); } catch (Exception ignored) { }
+            try { funkTrack.release(); } catch (Exception ignored) { }
+            funkTrack = null;
+        }
+    }
 
     private void showSlide() {
         if (slide >= messages.length) { showLoading(); return; }
@@ -122,6 +188,7 @@ public class NyroxSplashActivity extends Activity {
 
     @Override protected void onDestroy() {
         handler.removeCallbacksAndMessages(null);
+        stopOriginalFunkLoop();
         super.onDestroy();
     }
 
