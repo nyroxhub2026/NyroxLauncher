@@ -5,11 +5,18 @@ import static git.artdeell.mojo.Tools.shareLog;
 
 import android.content.Context;
 import android.content.Intent;
+import android.graphics.LinearGradient;
+import android.graphics.Shader;
+import android.text.Spannable;
+import android.text.SpannableString;
+import android.text.TextPaint;
+import android.text.style.CharacterStyle;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.Button;
 import android.widget.ImageButton;
 import android.widget.Toast;
+import android.graphics.Color;
 
 import androidx.activity.result.ActivityResultLauncher;
 import androidx.annotation.NonNull;
@@ -59,8 +66,26 @@ public class MainMenuFragment extends Fragment {
         Button mPlayButton = view.findViewById(R.id.play_button);
         mVersionSpinner = view.findViewById(R.id.mc_version_spinner);
 
-        mNewsButton.setOnClickListener(v -> Tools.openURL(requireActivity(), Tools.URL_HOME));
-        mDiscordButton.setOnClickListener(v -> Tools.openURL(requireActivity(), getString(R.string.social_media_invite)));
+        mNewsButton.setEnabled(false);
+        mNewsButton.setTextColor(Color.RED);
+        mDiscordButton.setTextSize(12);
+        mDiscordButton.setSingleLine(false);
+        mDiscordButton.setMaxLines(2);
+        mDiscordButton.setOnClickListener(v -> Tools.openURL(requireActivity(), "https://discord.gg/Uue4sk4Jn7"));
+        mDiscordButton.post(() -> {
+            String promo = mDiscordButton.getText().toString();
+            SpannableString styledPromo = new SpannableString(promo);
+            styledPromo.setSpan(new CharacterStyle() {
+                @Override
+                public void updateDrawState(TextPaint paint) {
+                    float width = Math.max(1, mDiscordButton.getWidth());
+                    paint.setShader(new LinearGradient(0, 0, width, 0,
+                            new int[]{0xFFFF7A00, 0xFFFFC247, 0xFFFF8A00},
+                            null, Shader.TileMode.CLAMP));
+                }
+            }, 0, styledPromo.length(), Spannable.SPAN_EXCLUSIVE_EXCLUSIVE);
+            mDiscordButton.setText(styledPromo);
+        });
         mCustomControlButton.setOnClickListener(v -> startActivity(new Intent(requireContext(), CustomControlsActivity.class)));
         mInstallJarButton.setOnClickListener(v -> runInstallerWithConfirmation());
         mEditProfileButton.setOnClickListener(v -> mVersionSpinner.openProfileEditor(requireActivity()));
@@ -72,10 +97,7 @@ public class MainMenuFragment extends Fragment {
         mOpenDirectoryButton.setOnClickListener((v)-> openGameDirectory(v.getContext()));
 
 
-        mNewsButton.setOnLongClickListener((v)->{
-            Tools.swapFragment(requireActivity(), GamepadMapperFragment.class, GamepadMapperFragment.TAG, null);
-            return true;
-        });
+
     }
 
     private void openGameDirectory(Context context) {
