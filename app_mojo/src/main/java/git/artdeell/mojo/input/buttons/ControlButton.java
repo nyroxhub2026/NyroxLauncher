@@ -140,7 +140,7 @@ public class ControlButton extends TextView implements ControlInterface {
 
     @Override
     public void handlePressed() {
-        PvpTouchFeedback.playButtonPress();
+        PvpTouchFeedback.playButtonPress(getContext());
         if(!getProperties().isToggle){
             sendKeyPresses(true);
         }
