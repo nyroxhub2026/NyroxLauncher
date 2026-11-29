@@ -1,8 +1,7 @@
 # NYROX Launcher
 
 <p align="center">
-  <!-- NYROX logo asset will be placed here once the official logo file is added to this repository. -->
-  <strong style="font-size:32px; letter-spacing:4px;">NYROX</strong>
+  <img src="./app_mojo/src/main/assets/nyrox-launcher-logo.png" width="320" alt="NYROX Launcher logo">
 </p>
 
 <p align="center">
