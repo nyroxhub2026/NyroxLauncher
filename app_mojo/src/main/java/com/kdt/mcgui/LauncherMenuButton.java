@@ -6,6 +6,8 @@ import android.content.res.TypedArray;
 import android.util.AttributeSet;
 import android.util.TypedValue;
 import android.view.Gravity;
+import android.view.MotionEvent;
+import android.view.animation.OvershootInterpolator;
 import android.view.ViewGroup;
 import android.widget.LinearLayout;
 
@@ -29,6 +31,18 @@ public class LauncherMenuButton extends ExtendedButton {
         setSettings();
     }
 
+
+    @Override
+    public boolean onTouchEvent(MotionEvent event) {
+        if (event.getActionMasked() == MotionEvent.ACTION_DOWN) {
+            animate().cancel();
+            setScaleX(0.97f); setScaleY(0.97f);
+        } else if (event.getActionMasked() == MotionEvent.ACTION_UP || event.getActionMasked() == MotionEvent.ACTION_CANCEL) {
+            animate().scaleX(1f).scaleY(1f).setDuration(180)
+                    .setInterpolator(new OvershootInterpolator(1.8f)).start();
+        }
+        return super.onTouchEvent(event);
+    }
 
     /** Set style stuff */
     private void setSettings(){
