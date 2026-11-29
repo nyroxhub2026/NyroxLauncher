@@ -1,7 +1,8 @@
 # NYROX Launcher
 
 <p align="center">
-  <img src="./app_mojo/src/main/assets/mojo.png" width="128" alt="NYROX Launcher">
+  <!-- NYROX logo asset will be placed here once the official logo file is added to this repository. -->
+  <strong style="font-size:32px; letter-spacing:4px;">NYROX</strong>
 </p>
 
 <p align="center">
@@ -44,7 +45,17 @@
 Եթե դեռ հրապարակված Release չկա, կարող ես հետևել GitHub Actions բաժնին՝ հասանելի build-երը տեսնելու համար։
 
 ### Տեսանյութ
-NYROX Launcher-ի ցուցադրական տեսանյութը շուտով կհրապարակվի։ Հղումը կավելացվի այստեղ։
+NYROX Launcher-ի ցուցադրական տեսանյութը կարող ես դիտել այստեղ։
+
+<p align="center">
+  <a href="https://youtu.be/f9f6DNsLECg">
+    <img src="https://img.youtube.com/vi/f9f6DNsLECg/maxresdefault.jpg" width="720" alt="Watch the NYROX Launcher video">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://youtu.be/f9f6DNsLECg"><strong>▶ WATCH NYROX LAUNCHER VIDEO</strong></a>
+</p>
 
 ### Խնդիրների հաղորդում
 Եթե խնդիր ես գտել, բացիր [Issue](https://github.com/nyroxhub2026/NyroxLauncher/issues) և հնարավորության դեպքում կցիր log ֆայլը։
@@ -72,7 +83,17 @@ NYROX Launcher-ի ցուցադրական տեսանյութը շուտով կհ�
 If no official release is available yet, check GitHub Actions for available development builds.
 
 ### Video
-A NYROX Launcher showcase video is coming soon. The video link will be added here.
+Watch the NYROX Launcher showcase video:
+
+<p align="center">
+  <a href="https://youtu.be/f9f6DNsLECg">
+    <img src="https://img.youtube.com/vi/f9f6DNsLECg/maxresdefault.jpg" width="720" alt="Watch the NYROX Launcher video">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://youtu.be/f9f6DNsLECg"><strong>▶ WATCH NYROX LAUNCHER VIDEO</strong></a>
+</p>
 
 ### Report an issue
 Found a problem? Open an [Issue](https://github.com/nyroxhub2026/NyroxLauncher/issues) and attach the relevant log file if possible.
@@ -100,7 +121,17 @@ Found a problem? Open an [Issue](https://github.com/nyroxhub2026/NyroxLauncher/i
 Agar abhi official Release uplabdh nahi hai, to development builds ke liye GitHub Actions dekhein.
 
 ### Video
-NYROX Launcher ka showcase video jald hi aayega. Video link yahan add kiya jayega.
+NYROX Launcher ka showcase video yahan dekhein:
+
+<p align="center">
+  <a href="https://youtu.be/f9f6DNsLECg">
+    <img src="https://img.youtube.com/vi/f9f6DNsLECg/maxresdefault.jpg" width="720" alt="Watch the NYROX Launcher video">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://youtu.be/f9f6DNsLECg"><strong>▶ WATCH NYROX LAUNCHER VIDEO</strong></a>
+</p>
 
 ### Problem report karein
 Koi samasya mili? [Issue](https://github.com/nyroxhub2026/NyroxLauncher/issues) kholein aur mumkin ho to sambandhit log file attach karein.
