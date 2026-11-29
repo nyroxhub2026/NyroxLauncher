@@ -61,6 +61,10 @@
             </intent-filter>
         </activity>
         <activity
+            android:name=".NyroxSplashActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
             android:name=".LauncherActivity"
             android:label="@string/app_short_name"
             android:windowSoftInputMode="adjustResize"/>
