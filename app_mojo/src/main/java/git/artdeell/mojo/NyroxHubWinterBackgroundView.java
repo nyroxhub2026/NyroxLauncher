@@ -36,23 +36,7 @@ public class NyroxHubWinterBackgroundView extends View {
         canvas.drawRect(0,0,w,h,paint);
         paint.setShader(null);
 
-        // Soft winter glow behind the seasonal greeting.
-        paint.setColor(0x223E9BD0);
-        canvas.drawCircle(w*0.5f,h*0.22f,w*0.48f,paint);
-
-        paint.setTextAlign(Paint.Align.CENTER);
-        paint.setShadowLayer(12*density,0,0,0xAA70CFFF);
-        paint.setTypeface(android.graphics.Typeface.create("sans-serif-black",android.graphics.Typeface.BOLD));
-        paint.setTextSize(19*density);
-        paint.setColor(0xFFFFE7A0);
-        canvas.drawText("NYROXHUB",w*0.5f,h*0.105f,paint);
-        paint.clearShadowLayer();
-        paint.setTypeface(android.graphics.Typeface.create("sans-serif-medium",android.graphics.Typeface.NORMAL));
-        paint.setTextSize(14*density);
-        paint.setColor(0xFFFFFFFF);
-        canvas.drawText("ՇՆՈՐՀԱՎՈՐ ԱՄԱՆՈՐ",w*0.5f,h*0.145f,paint);
-        canvas.drawText("ԵՒ ՍՈՒՐԲ ԾՆՈՒՆԴ 🇦🇲🎉",w*0.5f,h*0.178f,paint);
-
+        // Keep the animated snowfall and background free of text.
         paint.setColor(0xDDF4FBFF);
         for(int i=0;i<xs.length;i++) {
             ys[i]+=speeds[i]*0.0018f;
