@@ -22,6 +22,7 @@ import git.artdeell.mojo.input.EditorExitable;
 import git.artdeell.mojo.prefs.LauncherPreferences;
 import git.artdeell.mojo.utils.CropperUtils;
 
+import java.io.File;
 import java.io.IOException;
 
 
@@ -39,6 +40,7 @@ public class CustomControlsActivity extends BaseActivity implements EditorExitab
 		mCropperLauncher = CropperUtils.registerCropper(this, this);
 
 		setContentView(R.layout.activity_custom_controls);
+		installNyroxPvpProfiles();
 
 		mControlLayout = findViewById(R.id.customctrl_controllayout);
 		mDrawerLayout = findViewById(R.id.customctrl_drawerlayout);
@@ -78,6 +80,23 @@ public class CustomControlsActivity extends BaseActivity implements EditorExitab
 			mDrawerLayout.closeDrawers();
 		});
 		mControlLayout.setModifiable(true);
+	}
+
+
+	/**
+	 * Installs the bundled NYROX PvP layouts without overwriting user edits.
+	 * They can be selected from the editor's Load menu.
+	 */
+	private void installNyroxPvpProfiles() {
+		try {
+			if (Tools.CTRLMAP_PATH == null) Tools.initStorageConstants(this);
+			Tools.copyAssetFile(getAssets(), "nyrox_pvp_1_8_9.json",
+					new File(Tools.CTRLMAP_PATH, "NYROX PvP 1.8.9.json"), false);
+			Tools.copyAssetFile(getAssets(), "nyrox_pvp_1_20_1.json",
+					new File(Tools.CTRLMAP_PATH, "NYROX PvP 1.20.1.json"), false);
+		} catch (IOException exception) {
+			Tools.showError(this, exception);
+		}
 	}
 
 	@Override
