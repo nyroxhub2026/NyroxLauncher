@@ -48,7 +48,7 @@ NYROX Launcher-ի ցուցադրական տեսանյութը կարող ես դ
 
 <p align="center">
   <a href="https://youtu.be/f9f6DNsLECg">
-    <img src="https://img.youtube.com/vi/f9f6DNsLECg/maxresdefault.jpg" width="720" alt="Watch the NYROX Launcher video">
+    <img src="https://img.youtube.com/vi/f9f6DNsLECg/hqdefault.jpg" width="720" alt="Watch the NYROX Launcher video">
   </a>
 </p>
 
@@ -86,7 +86,7 @@ Watch the NYROX Launcher showcase video:
 
 <p align="center">
   <a href="https://youtu.be/f9f6DNsLECg">
-    <img src="https://img.youtube.com/vi/f9f6DNsLECg/maxresdefault.jpg" width="720" alt="Watch the NYROX Launcher video">
+    <img src="https://img.youtube.com/vi/f9f6DNsLECg/hqdefault.jpg" width="720" alt="Watch the NYROX Launcher video">
   </a>
 </p>
 
@@ -124,7 +124,7 @@ NYROX Launcher ka showcase video yahan dekhein:
 
 <p align="center">
   <a href="https://youtu.be/f9f6DNsLECg">
-    <img src="https://img.youtube.com/vi/f9f6DNsLECg/maxresdefault.jpg" width="720" alt="Watch the NYROX Launcher video">
+    <img src="https://img.youtube.com/vi/f9f6DNsLECg/hqdefault.jpg" width="720" alt="Watch the NYROX Launcher video">
   </a>
 </p>
 
