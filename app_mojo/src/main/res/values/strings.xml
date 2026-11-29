@@ -100,6 +100,13 @@
     <string name="mcn_exit_confirm">Are you sure want to force close?</string>
     <string name="mcn_check_fail_vulkan_support">Zink (Vulkan) renderer is not supported on this device!</string>
 
+    <!-- NYROX PvP touch feedback -->
+    <string name="preference_category_nyrox_pvp_sound">NYROX PvP feedback</string>
+    <string name="preference_pvp_touch_sounds_title">Touch button sounds</string>
+    <string name="preference_pvp_touch_sounds_summary">Play a short sound when an on-screen control is pressed</string>
+    <string name="preference_pvp_sound_volume_title">Touch sound volume</string>
+    <string name="preference_pvp_sound_volume_summary">Adjust the volume of NYROX touch feedback</string>
+
     <!-- MainActivity: Control buttons -->
     <string name="control_chat">Chat</string>
     <string name="control_debug">Debug</string>
