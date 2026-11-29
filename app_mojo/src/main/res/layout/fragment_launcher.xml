@@ -124,7 +124,7 @@
 		android:id="@+id/_background_display_view"
 		android:layout_width="match_parent"
 		android:layout_height="0dp"
-		android:background="@color/background_bottom_bar"
+		android:background="#55304A68"
 		android:translationZ="-1dp"
 
 		app:layout_constraintBottom_toBottomOf="parent"
