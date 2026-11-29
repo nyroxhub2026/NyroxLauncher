@@ -4,7 +4,7 @@ import android.content.*;
 import android.graphics.*;
 import android.util.*;
 import android.view.MotionEvent;
-import android.view.animation.OvershootInterpolator;\nimport android.view.animation.OvershootInterpolator;
+import android.view.animation.OvershootInterpolator;
 
 import androidx.core.content.res.ResourcesCompat;
 
