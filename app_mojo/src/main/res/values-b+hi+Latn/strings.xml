@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_short_name">NYROX Launcher V4</string>
+    <string name="preference_language_title">Bhasha / Language</string>
+    <string name="preference_language_summary">Launcher ki bhasha chunein. Badlav turant lagu hoga.</string>
+    <string name="preference_category_main_categories">Settings</string>
+    <string name="preference_video_title">Video settings</string>
+    <string name="preference_video_description">Graphics aur performance ke options</string>
+    <string name="preference_control_title">Controls</string>
+    <string name="preference_control_description">Touch controls aur PvP options</string>
+    <string name="preference_java_title">Java settings</string>
+    <string name="preference_java_description">Java runtime aur memory settings</string>
+    <string name="preference_misc_title">Dusri settings</string>
+    <string name="preference_misc_description">Launcher ki anya settings</string>
+    <string name="preference_experimental_title">Experimental</string>
+    <string name="preference_experimental_description">Launcher ke naye prayogik features</string>
+    <string name="preference_ask_for_notification_title">Notifications ki anumati dein</string>
+    <string name="preference_ask_for_notification_description">Notification permission dobara maangne ke liye tap karein.</string>
+    <string name="main_play">KHELEIN</string>
+    <string name="mcl_option_customcontrol">CUSTOM CONTROLS</string>
+    <string name="main_install_jar_file">JAR FILE INSTALL KAREIN</string>
+    <string name="main_share_logs">LOGS SHARE KAREIN</string>
+    <string name="global_edit">Badlein</string>
+    <string name="global_save">Save karein</string>
+    <string name="global_remove">Hataein</string>
+    <string name="global_select">Chunein</string>
+    <string name="global_retry">Dobara koshish karein</string>
+</resources>
