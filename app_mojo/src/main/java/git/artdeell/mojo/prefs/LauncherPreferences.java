@@ -61,6 +61,8 @@ public class LauncherPreferences {
     public static boolean PREF_USE_ANGLE = false;
 
     public static boolean PREF_BUTTON_ALL_CAPS = true;
+    public static boolean PREF_PVP_TOUCH_SOUNDS = true;
+    public static int PREF_PVP_SOUND_VOLUME = 65;
     public static boolean PREF_DUMP_SHADERS = false;
     public static float PREF_DEADZONE_SCALE = 1f;
     public static boolean PREF_BIG_CORE_AFFINITY = false;
@@ -112,6 +114,8 @@ public class LauncherPreferences {
         PREF_FORCE_VSYNC = DEFAULT_PREF.getBoolean("force_vsync", isDevicePowerful);
         PREF_USE_ANGLE = DEFAULT_PREF.getBoolean("use_angle", false);
         PREF_BUTTON_ALL_CAPS = DEFAULT_PREF.getBoolean("buttonAllCaps", true);
+        PREF_PVP_TOUCH_SOUNDS = DEFAULT_PREF.getBoolean("pvpTouchSounds", true);
+        PREF_PVP_SOUND_VOLUME = DEFAULT_PREF.getInt("pvpSoundVolume", 65);
         PREF_DUMP_SHADERS = DEFAULT_PREF.getBoolean("dump_shaders", false);
         PREF_DEADZONE_SCALE = ((float) DEFAULT_PREF.getInt("gamepad_deadzone_scale", 100))/100f;
         PREF_BIG_CORE_AFFINITY = DEFAULT_PREF.getBoolean("bigCoreAffinity", false);
