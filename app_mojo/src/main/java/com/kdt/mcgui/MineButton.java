@@ -2,7 +2,9 @@ package com.kdt.mcgui;
 
 import android.content.*;
 import android.graphics.*;
-import android.util.*;\nimport android.view.MotionEvent;\nimport android.view.animation.OvershootInterpolator;
+import android.util.*;
+import android.view.MotionEvent;
+import android.view.animation.OvershootInterpolator;\nimport android.view.animation.OvershootInterpolator;
 
 import androidx.core.content.res.ResourcesCompat;
 
@@ -17,6 +19,17 @@ public class MineButton extends androidx.appcompat.widget.AppCompatButton {
 	public MineButton(Context ctx, AttributeSet attrs) {
 		super(ctx, attrs);
 		init();
+	}
+
+	@Override
+	public boolean onTouchEvent(MotionEvent event) {
+		if (event.getActionMasked() == MotionEvent.ACTION_DOWN) {
+			animate().cancel();
+			setScaleX(0.96f); setScaleY(0.96f);
+		} else if (event.getActionMasked() == MotionEvent.ACTION_UP || event.getActionMasked() == MotionEvent.ACTION_CANCEL) {
+			animate().scaleX(1f).scaleY(1f).setDuration(180).setInterpolator(new OvershootInterpolator(2f)).start();
+		}
+		return super.onTouchEvent(event);
 	}
 
 	public void init() {
