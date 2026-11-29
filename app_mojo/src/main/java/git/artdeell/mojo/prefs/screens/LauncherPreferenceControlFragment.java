@@ -33,6 +33,11 @@ public class LauncherPreferenceControlFragment extends LauncherPreferenceFragmen
         seek2.setValue(longPressTrigger);
         seek2.setSuffix(" ms");
 
+        CustomSeekBarPreference pvpSoundVolume = requirePreference("pvpSoundVolume",
+                CustomSeekBarPreference.class);
+        pvpSoundVolume.setValue(LauncherPreferences.PREF_PVP_SOUND_VOLUME);
+        pvpSoundVolume.setSuffix(" %");
+
         CustomSeekBarPreference seek3 = requirePreference("buttonscale",
                 CustomSeekBarPreference.class);
         seek3.setValue(prefButtonSize);
