@@ -21,11 +21,11 @@ def getVersionName = {
     def latestCommit = grgit.log(maxCommits: 1)
     def dateToday = getDate()
     if(currentBranch == null || latestCommit == null) {
-        return "LOCAL-${dateToday}"
+        return "NYROX-V4-LOCAL-${dateToday}"
     }else {
         def branchName = currentBranch.getName()
         def commitAbbreviation = latestCommit.abbreviatedId
-        return "justicia-${dateToday}-${commitAbbreviation}-${branchName}"
+        return "NYROX-V4-${dateToday}-${commitAbbreviation}-${branchName}"
     }
 }
 
