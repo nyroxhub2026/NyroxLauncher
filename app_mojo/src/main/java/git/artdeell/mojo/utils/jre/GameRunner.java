@@ -45,6 +45,12 @@ import java.util.Map;
 import git.artdeell.mojo.R;
 
 public class GameRunner {
+    private static volatile boolean sJoinNyroxHubOnNextLaunch;
+
+    /** Request a one-time direct connection after the next game launch. */
+    public static void requestNyroxHubJoin() {
+        sJoinNyroxHubOnNextLaunch = true;
+    }
     /**
      * Optimization mods based on Sodium can mitigate the render distance issue. Check if Sodium
      * or its derivative is currently installed to skip the render distance check.
@@ -242,6 +248,11 @@ public class GameRunner {
         // Pre-process specific files
         disableSplash(gamedir);
         List<String> launchArgs = getMoJsonClientArgs(account, versionInfo, gamedir);
+        if (sJoinNyroxHubOnNextLaunch) {
+            sJoinNyroxHubOnNextLaunch = false;
+            launchArgs.add("--server");
+            launchArgs.add("am.nyroxhub.bond");
+        }
 
         // Select the appropriate openGL version
         OldVersionsUtils.selectOpenGlVersion(versionInfo);
