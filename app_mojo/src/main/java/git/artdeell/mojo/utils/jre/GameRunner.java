@@ -250,7 +250,7 @@ public class GameRunner {
         List<String> launchArgs = getMoJsonClientArgs(account, versionInfo, gamedir);
         if (sJoinNyroxHubOnNextLaunch) {
             sJoinNyroxHubOnNextLaunch = false;
-            launchArgs.add("--server");
+            launchArgs.add("--quickPlayMultiplayer");
             launchArgs.add("am.nyroxhub.bond");
         }
 
