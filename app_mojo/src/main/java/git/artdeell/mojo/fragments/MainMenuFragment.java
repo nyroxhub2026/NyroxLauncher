@@ -36,6 +36,7 @@ import git.artdeell.mojo.extra.ExtraCore;
 import git.artdeell.mojo.instances.Instance;
 import git.artdeell.mojo.instances.Instances;
 import git.artdeell.mojo.utils.FileUtils;
+import git.artdeell.mojo.utils.jre.GameRunner;
 
 import java.io.File;
 
@@ -61,6 +62,7 @@ public class MainMenuFragment extends Fragment {
         Button mInstallJarButton = view.findViewById(R.id.install_jar_button);
         Button mShareLogsButton = view.findViewById(R.id.share_logs_button);
         Button mOpenDirectoryButton = view.findViewById(R.id.open_files_button);
+        Button mNyroxHubButton = view.findViewById(R.id.nyroxhub_button);
 
         ImageButton mEditProfileButton = view.findViewById(R.id.edit_profile_button);
         Button mPlayButton = view.findViewById(R.id.play_button);
@@ -91,6 +93,11 @@ public class MainMenuFragment extends Fragment {
         mEditProfileButton.setOnClickListener(v -> mVersionSpinner.openProfileEditor(requireActivity()));
 
         mPlayButton.setOnClickListener(v -> ExtraCore.setValue(ExtraConstants.LAUNCH_GAME, true));
+        mNyroxHubButton.setOnClickListener(v -> {
+            if (!ProgressLayout.ensureNoOngoingTasks(requireContext())) return;
+            GameRunner.requestNyroxHubJoin();
+            ExtraCore.setValue(ExtraConstants.LAUNCH_GAME, true);
+        });
 
         mShareLogsButton.setOnClickListener((v) -> shareLog(requireContext()));
 
